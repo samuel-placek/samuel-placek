@@ -2,7 +2,7 @@
 
 Engineering student at **ENSAE Paris** (applied mathematics, statistics, economics), interested in **AI, LLMs and data analysis**.
 
-🔎 Looking for a **3-month AI / Data internship** (June – August 2027).
+Looking for a **3-month AI / Data internship** (June – August 2027).
 
 ### What I work on
 - **LLM-based tools**: at AXA Group Operations, I built *Sentinel*, an LLM pipeline that generates and scores AI-related risk scenarios (plausibility × severity) and doubled the team's risk library. The tool is internal, so its code is not public.
